@@ -32,9 +32,9 @@
 <text x="680" y="200" text-anchor="end" fill="#9198a1">383 KB</text>
 <text x="40" y="226" fill="#e6edf3">Nix</text>
 <rect x="160" y="216" width="300" height="10" rx="2" fill="#21262d"/>
-<rect x="160" y="216" width="8.1" height="10" rx="2" fill="#199e70"/>
+<rect x="160" y="216" width="8.3" height="10" rx="2" fill="#199e70"/>
 <text x="560" y="226" text-anchor="end" fill="#e6edf3">2.0%</text>
-<text x="680" y="226" text-anchor="end" fill="#9198a1">206 KB</text>
+<text x="680" y="226" text-anchor="end" fill="#9198a1">211 KB</text>
 <text x="40" y="252" fill="#e6edf3">Other</text>
 <rect x="160" y="242" width="300" height="10" rx="2" fill="#21262d"/>
 <rect x="160" y="242" width="14.5" height="10" rx="2" fill="#6e7681"/>
