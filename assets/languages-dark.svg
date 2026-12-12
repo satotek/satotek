@@ -8,12 +8,12 @@
 <text x="40" y="96" fill="#e6edf3">Rust</text>
 <rect x="160" y="86" width="300" height="10" rx="2" fill="#21262d"/>
 <rect x="160" y="86" width="300.0" height="10" rx="2" fill="#c98500"/>
-<text x="560" y="96" text-anchor="end" fill="#e6edf3">64.8%</text>
+<text x="560" y="96" text-anchor="end" fill="#e6edf3">64.7%</text>
 <text x="680" y="96" text-anchor="end" fill="#9198a1">7.8 MB</text>
 <text x="40" y="122" fill="#e6edf3">Kotlin</text>
 <rect x="160" y="112" width="300" height="10" rx="2" fill="#21262d"/>
-<rect x="160" y="112" width="77.7" height="10" rx="2" fill="#9085e9"/>
-<text x="560" y="122" text-anchor="end" fill="#e6edf3">16.8%</text>
+<rect x="160" y="112" width="78.4" height="10" rx="2" fill="#9085e9"/>
+<text x="560" y="122" text-anchor="end" fill="#e6edf3">16.9%</text>
 <text x="680" y="122" text-anchor="end" fill="#9198a1">2.0 MB</text>
 <text x="40" y="148" fill="#e6edf3">Swift</text>
 <rect x="160" y="138" width="300" height="10" rx="2" fill="#21262d"/>
