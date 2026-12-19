@@ -8,37 +8,37 @@
 <text x="40" y="96" fill="#e6edf3">Rust</text>
 <rect x="160" y="86" width="300" height="10" rx="2" fill="#21262d"/>
 <rect x="160" y="86" width="300.0" height="10" rx="2" fill="#c98500"/>
-<text x="560" y="96" text-anchor="end" fill="#e6edf3">62.9%</text>
-<text x="680" y="96" text-anchor="end" fill="#9198a1">7.8 MB</text>
+<text x="560" y="96" text-anchor="end" fill="#e6edf3">62.6%</text>
+<text x="680" y="96" text-anchor="end" fill="#9198a1">7.9 MB</text>
 <text x="40" y="122" fill="#e6edf3">Kotlin</text>
 <rect x="160" y="112" width="300" height="10" rx="2" fill="#21262d"/>
-<rect x="160" y="112" width="83.3" height="10" rx="2" fill="#9085e9"/>
-<text x="560" y="122" text-anchor="end" fill="#e6edf3">17.5%</text>
+<rect x="160" y="112" width="83.0" height="10" rx="2" fill="#9085e9"/>
+<text x="560" y="122" text-anchor="end" fill="#e6edf3">17.3%</text>
 <text x="680" y="122" text-anchor="end" fill="#9198a1">2.2 MB</text>
 <text x="40" y="148" fill="#e6edf3">Swift</text>
 <rect x="160" y="138" width="300" height="10" rx="2" fill="#21262d"/>
-<rect x="160" y="138" width="37.9" height="10" rx="2" fill="#d95926"/>
+<rect x="160" y="138" width="38.2" height="10" rx="2" fill="#d95926"/>
 <text x="560" y="148" text-anchor="end" fill="#e6edf3">8.0%</text>
-<text x="680" y="148" text-anchor="end" fill="#9198a1">991 KB</text>
+<text x="680" y="148" text-anchor="end" fill="#9198a1">1.0 MB</text>
 <text x="40" y="174" fill="#e6edf3">TypeScript</text>
 <rect x="160" y="164" width="300" height="10" rx="2" fill="#21262d"/>
-<rect x="160" y="164" width="15.0" height="10" rx="2" fill="#3987e5"/>
+<rect x="160" y="164" width="14.9" height="10" rx="2" fill="#3987e5"/>
 <text x="560" y="174" text-anchor="end" fill="#e6edf3">3.1%</text>
 <text x="680" y="174" text-anchor="end" fill="#9198a1">391 KB</text>
 <text x="40" y="200" fill="#e6edf3">CSS</text>
 <rect x="160" y="190" width="300" height="10" rx="2" fill="#21262d"/>
-<rect x="160" y="190" width="14.7" height="10" rx="2" fill="#d55181"/>
-<text x="560" y="200" text-anchor="end" fill="#e6edf3">3.1%</text>
+<rect x="160" y="190" width="14.6" height="10" rx="2" fill="#d55181"/>
+<text x="560" y="200" text-anchor="end" fill="#e6edf3">3.0%</text>
 <text x="680" y="200" text-anchor="end" fill="#9198a1">383 KB</text>
 <text x="40" y="226" fill="#e6edf3">Nix</text>
 <rect x="160" y="216" width="300" height="10" rx="2" fill="#21262d"/>
-<rect x="160" y="216" width="7.9" height="10" rx="2" fill="#199e70"/>
+<rect x="160" y="216" width="7.7" height="10" rx="2" fill="#199e70"/>
 <text x="560" y="226" text-anchor="end" fill="#e6edf3">1.6%</text>
-<text x="680" y="226" text-anchor="end" fill="#9198a1">205 KB</text>
+<text x="680" y="226" text-anchor="end" fill="#9198a1">201 KB</text>
 <text x="40" y="252" fill="#e6edf3">Other</text>
 <rect x="160" y="242" width="300" height="10" rx="2" fill="#21262d"/>
-<rect x="160" y="242" width="17.9" height="10" rx="2" fill="#6e7681"/>
-<text x="560" y="252" text-anchor="end" fill="#e6edf3">3.8%</text>
-<text x="680" y="252" text-anchor="end" fill="#9198a1">469 KB</text>
-<text x="24" y="296" font-size="12" fill="#6e7681">12.5 MB across 16 public repos · by bytes</text>
+<rect x="160" y="242" width="20.9" height="10" rx="2" fill="#6e7681"/>
+<text x="560" y="252" text-anchor="end" fill="#e6edf3">4.4%</text>
+<text x="680" y="252" text-anchor="end" fill="#9198a1">547 KB</text>
+<text x="24" y="296" font-size="12" fill="#6e7681">12.6 MB across 16 public repos · by bytes</text>
 </svg>
