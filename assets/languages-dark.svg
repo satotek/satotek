@@ -17,7 +17,7 @@
 <text x="680" y="122" text-anchor="end" fill="#9198a1">2.2 MB</text>
 <text x="40" y="148" fill="#e6edf3">Swift</text>
 <rect x="160" y="138" width="300" height="10" rx="2" fill="#21262d"/>
-<rect x="160" y="138" width="38.5" height="10" rx="2" fill="#d95926"/>
+<rect x="160" y="138" width="38.8" height="10" rx="2" fill="#d95926"/>
 <text x="560" y="148" text-anchor="end" fill="#e6edf3">8.0%</text>
 <text x="680" y="148" text-anchor="end" fill="#9198a1">1.0 MB</text>
 <text x="40" y="174" fill="#e6edf3">TypeScript</text>
